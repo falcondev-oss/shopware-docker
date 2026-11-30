@@ -3,7 +3,7 @@
 Production image and Docker Swarm stack for Shopware 6.7, for use behind any reverse proxy. Extensions are installed and updated in the Administration, like on a normal server. No custom build is needed.
 
 ```text
-ghcr.io/falcondev-oss/shopware:6.7.16.1   # exact Shopware version
+ghcr.io/falcondev-oss/shopware:6.7.16.2   # exact Shopware version
 ghcr.io/falcondev-oss/shopware:6.7        # newest 6.7 patch release
 ghcr.io/falcondev-oss/shopware:latest
 ```
@@ -113,7 +113,7 @@ See `.env.example`. Tuning: `WORKER_REPLICAS`, `DB_BUFFER_POOL_SIZE` (about 70 %
 ## Build the image
 
 ```sh
-docker build --build-arg SHOPWARE_VERSION=6.7.16.1 -t shopware .
+docker build --build-arg SHOPWARE_VERSION=6.7.16.2 -t shopware .
 ```
 
 A new Shopware version needs only a new `SHOPWARE_VERSION` in the `Dockerfile`. CI publishes the image on every push to `main`.

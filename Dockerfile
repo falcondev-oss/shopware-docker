@@ -4,7 +4,7 @@ ARG PHP_VERSION=8.4
 
 FROM ghcr.io/shopware/docker-base:${PHP_VERSION}-frankenphp AS build
 
-ARG SHOPWARE_VERSION=6.7.16.1
+ARG SHOPWARE_VERSION=6.7.16.2
 
 COPY --from=composer:2 /usr/bin/composer /usr/local/bin/composer
 
@@ -35,7 +35,7 @@ EOF
 
 FROM ghcr.io/shopware/docker-base:${PHP_VERSION}-frankenphp
 
-ARG SHOPWARE_VERSION=6.7.16.1
+ARG SHOPWARE_VERSION=6.7.16.2
 
 LABEL org.opencontainers.image.source=https://github.com/falcondev-oss/shopware-docker \
       org.opencontainers.image.version=${SHOPWARE_VERSION}
